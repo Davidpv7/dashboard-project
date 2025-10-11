@@ -1,0 +1,26 @@
+* {
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+
+}
+
+.side-bar {
+    display: grid;
+    background-color: #357EC7;
+    height: 100vh;
+}
+
+.menu-side-bar ul {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+    color: white;
+}
+
+.menu-side-bar img {
+    width: 20px;
+    height: 20px;
+}
